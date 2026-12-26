@@ -1,18 +1,18 @@
-PRODIGY_DS_02
+# PRODIGY_DS_02
 
-Task 2: Exploratory Data Analysis (EDA)
+## Task 2: Exploratory Data Analysis (EDA)
 
-Internship: Prodigy Infotech – Data Science Internship
+## Internship: Prodigy Infotech – Data Science Internship
 
-Dataset: Titanic Dataset
+### Dataset: Titanic Dataset
 
-Tool Used: Microsoft Excel
+### Tool Used: Microsoft Excel
 
-Project Overview
+### Project Overview
 
 Performed Exploratory Data Analysis on the Titanic dataset to understand passenger information and survival patterns.
 
-Analysis Performed
+### Analysis Performed
 
 - Data cleaning and handling missing values.
 - Identifying and checking duplicate records.
@@ -21,7 +21,7 @@ Analysis Performed
 - Comparing survival patterns across different passenger groups.
 - Creating charts and a dashboard to present the findings.
 
-Files Included
+### Files Included
 
 - Excel workbook containing the cleaned dataset, analysis and dashboard.
 - Visualizations representing the analysis results.
